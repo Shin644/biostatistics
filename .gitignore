@@ -1,23 +1,36 @@
-# Node / Frontend
-node_modules/
-frontend/dist/
-frontend/.vite/
-*.local
+# 本地课程资料（体积较大，不推送至 Git 远端）
+docx/
+kownledge/
 
-# Python / Backend
+# Office 临时文件 / 锁文件
+~$*
+.~lock.*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# macOS / Linux
+.DS_Store
+
+# Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
+.env
+.pytest_cache/
 *.db
 *.sqlite3
 
-# IDE & OS
+# Node
+node_modules/
+dist/
+frontend/dist/
+*.tsbuildinfo
+
+# 编辑器
 .vscode/
 .idea/
-.DS_Store
-Thumbs.db
-
-# Env
-.env
-.env.*
